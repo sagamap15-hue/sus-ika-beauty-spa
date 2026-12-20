@@ -1,0 +1,6 @@
+{
+  "name": "Susi'ika Beauty Spa – Mom & Baby Care",
+  "description": "Layanan home care pijat, perawatan tubuh, ibu pasca melahirkan, dan bayi profesional untuk wilayah Tangerang Selatan & Bandung. Pesan mudah langsung melalui WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

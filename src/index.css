@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon-deep: #3B0A14;
+  --color-maroon: #5A0F1E;
+  --color-maroon-soft: #7B1C2E;
+  --color-gold: #C9A24B;
+  --color-gold-bright: #E6C976;
+  --color-gold-pale: #F3E3B3;
+  --color-cream: #FBF4E4;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #3B0A14;
+    color: #FBF4E4;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #3B0A14;
+    color: #FBF4E4;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #E6C976;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle batik/floral lattice pattern rendered purely with maroon & gold SVG data URI */
+.bg-batik-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='88' height='88' viewBox='0 0 88 88' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-width='0.75' stroke-opacity='0.11'%3E%3Cpath d='M44 8 C52 24 64 36 80 44 C64 52 52 64 44 80 C36 64 24 52 8 44 C24 36 36 24 44 8 Z'/%3E%3Cpath d='M44 22 C49 32 56 39 66 44 C56 49 49 56 44 66 C39 56 32 49 22 44 C32 39 39 32 44 22 Z'/%3E%3Ccircle cx='44' cy='44' r='4'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Ccircle cx='88' cy='0' r='8'/%3E%3Ccircle cx='0' cy='88' r='8'/%3E%3Ccircle cx='88' cy='88' r='8'/%3E%3Cpath d='M44 0 V10 M44 78 V88 M0 44 H10 M78 44 H88'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 88px 88px;
+}
+
+.bg-batik-light {
+  background-image: url("data:image/svg+xml,%3Csvg width='88' height='88' viewBox='0 0 88 88' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-width='0.75' stroke-opacity='0.16'%3E%3Cpath d='M44 8 C52 24 64 36 80 44 C64 52 52 64 44 80 C36 64 24 52 8 44 C24 36 36 24 44 8 Z'/%3E%3Ccircle cx='44' cy='44' r='3.5'/%3E%3Cpath d='M0 0 L12 12 M88 0 L76 12 M0 88 L12 76 M88 88 L76 76'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 88px 88px;
+}
+
+/* Gold shimmer text animation for logo wordmark */
+.text-gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #C9A24B 0%,
+    #F3E3B3 28%,
+    #E6C976 48%,
+    #FBF4E4 55%,
+    #E6C976 62%,
+    #C9A24B 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 5.5s linear infinite;
+}
+
+@keyframes goldShimmer {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+/* Gold promo marquee */
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+/* Floating gold flower petals in Hero */
+@keyframes petalDrift {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.65;
+  }
+  50% {
+    transform: translate3d(38px, 42vh, 0) rotate(140deg);
+    opacity: 0.45;
+  }
+  85% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(-24px, 95vh, 0) rotate(290deg);
+    opacity: 0;
+  }
+}
+
+.animate-petal {
+  animation: petalDrift linear infinite;
+  will-change: transform, opacity;
+}
+
+/* Cart icon shake when item is added */
+@keyframes cartShake {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  20% {
+    transform: rotate(-12deg) scale(1.08);
+  }
+  45% {
+    transform: rotate(10deg) scale(1.08);
+  }
+  70% {
+    transform: rotate(-6deg) scale(1.03);
+  }
+  85% {
+    transform: rotate(4deg) scale(1.02);
+  }
+}
+
+.animate-cart-shake {
+  animation: cartShake 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Badge pop */
+@keyframes badgePop {
+  0% {
+    transform: scale(0.7);
+  }
+  55% {
+    transform: scale(1.28);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-badge-pop {
+  animation: badgePop 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Button ripple */
+@keyframes rippleExpand {
+  0% {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(3.5);
+    opacity: 0;
+  }
+}
+
+.animate-ripple {
+  animation: rippleExpand 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Double-framed luxury card motif */
+.luxury-double-frame {
+  position: relative;
+  border: 1px solid rgba(201, 162, 75, 0.42);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-double-frame::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(201, 162, 75, 0.22);
+  border-radius: inherit;
+  pointer-events: none;
+  transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-double-frame:hover {
+  transform: translateY(-4px);
+  border-color: rgba(230, 201, 118, 0.9);
+  box-shadow: 0 18px 36px -14px rgba(23, 3, 8, 0.72), 0 0 22px -6px rgba(201, 162, 75, 0.28);
+}
+
+.luxury-double-frame:hover::before {
+  border-color: rgba(230, 201, 118, 0.46);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .text-gold-shimmer,
+  .animate-marquee,
+  .animate-petal,
+  .animate-cart-shake,
+  .animate-badge-pop,
+  .animate-ripple {
+    animation: none !important;
+  }
+  .luxury-double-frame,
+  .luxury-double-frame::before {
+    transition: none !important;
+  }
+  .luxury-double-frame:hover {
+    transform: none;
+  }
+}
