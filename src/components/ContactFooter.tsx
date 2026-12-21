@@ -66,7 +66,7 @@ export function ContactFooter() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               {SITE_CONFIG.whatsappAdmins.map((admin) => {
                 const waHref = `https://wa.me/${admin.number}?text=${encodeURIComponent(
-                  "Halo Susi'ika Beauty Spa 🌸\nSaya ingin informasi dan pemesanan layanan. Terima kasih."
+                  "Halo Sus'ika Beauty Spa 🌸\nSaya ingin informasi dan pemesanan layanan. Terima kasih."
                 )}`;
 
                 return (

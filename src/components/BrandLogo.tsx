@@ -8,7 +8,7 @@ interface BrandLogoProps {
 }
 
 /**
- * Menampilkan logo resmi Susi'ika Beauty Spa dalam bingkai lingkaran emas
+ * Menampilkan logo resmi Sus'ika Beauty Spa dalam bingkai lingkaran emas
  * agar tepi kotak hitam pada file asli terpotong rapi dan menyatu dengan tema marun-emas.
  */
 export function BrandLogo({

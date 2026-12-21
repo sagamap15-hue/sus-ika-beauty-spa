@@ -124,7 +124,7 @@ export function ProgramsSection() {
               <div className="pt-4 border-t border-[#C9A24B]/25">
                 <a
                   href={makeWaLink(
-                    "Halo Susi'ika Beauty Spa 🌸\nSaya tertarik mendaftar / bertanya mengenai Private Pelatihan Sus Pasca Melahirkan (Post Partum). Terima kasih."
+                    "Halo Sus'ika Beauty Spa 🌸\nSaya tertarik mendaftar / bertanya mengenai Private Pelatihan Sus Pasca Melahirkan (Post Partum). Terima kasih."
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -226,7 +226,7 @@ export function ProgramsSection() {
               <div className="pt-4 border-t border-[#C9A24B]/25 flex flex-col sm:flex-row gap-2.5">
                 <a
                   href={makeWaLink(
-                    "Halo Susi'ika Beauty Spa 🌸\nSaya ingin mendaftar Private Pelatihan / Seminar Lymphatic Drainage & Slimming Body RF (17-18 Desember 2026). Terima kasih."
+                    "Halo Sus'ika Beauty Spa 🌸\nSaya ingin mendaftar Private Pelatihan / Seminar Lymphatic Drainage & Slimming Body RF (17-18 Desember 2026). Terima kasih."
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -307,7 +307,7 @@ export function ProgramsSection() {
               <div className="pt-4 border-t border-[#C9A24B]/25">
                 <a
                   href={makeWaLink(
-                    "Halo Susi'ika Beauty Spa 🌸\nSaya ingin informasi ketersediaan dan biaya Team Sus Pasca (menginap / home care 30–40 hari). Terima kasih."
+                    "Halo Sus'ika Beauty Spa 🌸\nSaya ingin informasi ketersediaan dan biaya Team Sus Pasca (menginap / home care 30–40 hari). Terima kasih."
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

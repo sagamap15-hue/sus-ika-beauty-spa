@@ -8,7 +8,7 @@ export function Hero() {
   const titleWords = SITE_CONFIG.brandName.split(' ');
   const primaryAdmin = SITE_CONFIG.whatsappAdmins[0];
   const quickWaUrl = `https://wa.me/${primaryAdmin.number}?text=${encodeURIComponent(
-    "Halo Susi'ika Beauty Spa 🌸\nSaya ingin bertanya mengenai layanan dan jadwal perawatan. Terima kasih."
+    "Halo Sus'ika Beauty Spa 🌸\nSaya ingin bertanya mengenai layanan dan jadwal perawatan. Terima kasih."
   )}`;
 
   return (

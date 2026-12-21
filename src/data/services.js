@@ -22,7 +22,7 @@ import imgMasakCiakpo from '../assets/services/21-masak-ciakpo.jpeg';
 import imgRfLipolysis from '../assets/services/22-rf-lipolysis.jpeg';
 
 /**
- * Daftar lengkap layanan & harga Susi'ika Beauty Spa – Mom & Baby Care.
+ * Daftar lengkap layanan & harga Sus'ika Beauty Spa – Mom & Baby Care.
  * Seluruh foto diimpor dari src/assets/services/ sehingga ikut ter-bundle permanen oleh Vite.
  */
 

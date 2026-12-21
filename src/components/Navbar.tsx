@@ -24,7 +24,7 @@ export function Navbar({ totalItems, shakeKey, onOpenCart }: NavbarProps) {
         <a
           href="#beranda"
           className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 group focus-visible:rounded"
-          aria-label="Beranda Susi'ika Beauty Spa"
+          aria-label="Beranda Sus'ika Beauty Spa"
         >
           <BrandLogo className="w-9 h-9 sm:w-10 sm:h-10 transition-transform duration-300 group-hover:scale-105" />
           <span className="font-serif text-2xl sm:text-[1.75rem] font-semibold tracking-wide text-gold-shimmer leading-none">

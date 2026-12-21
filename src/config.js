@@ -4,12 +4,12 @@ import posterLymphaticImage from './assets/images/poster_pelatihan_lymphatic.jpe
 import momBabyCareImage from './assets/images/promo_mom_baby_care_1797780565212.jpg';
 
 /**
- * Konfigurasi utama website Susi'ika Beauty Spa – Mom & Baby Care.
+ * Konfigurasi utama website Sus'ika Beauty Spa – Mom & Baby Care.
  * Ubah nama, tagline, nomor WhatsApp, logo, dan gambar hero di satu file ini.
  */
 export const SITE_CONFIG = {
-  brandName: "Susi'ika Beauty Spa",
-  shortName: "Susi'ika",
+  brandName: "Sus'ika Beauty Spa",
+  shortName: "Sus'ika",
   tagline: 'Mom & Baby Care',
   heroDescription:
     'Sentuhan hangat perawatan tubuh, ibu hamil, pasca melahirkan, hingga pijat bayi langsung ke rumah Anda. Tenang, higienis, dan penuh kasih.',
@@ -17,24 +17,24 @@ export const SITE_CONFIG = {
   marqueeText:
     'Promo spesial • Gold Limfatik • Platinum Slimming • Pijat Hamil • Hot Stone',
   footerClosing:
-    "Silakan hubungi Susi'ika Beauty Spa untuk informasi dan pemesanan.",
+    "Silakan hubungi Sus'ika Beauty Spa untuk informasi dan pemesanan.",
 
   // Logo resmi, foto profil pemilik, & gambar hero
   logo: '/assets/aistudio/c17206fd-6ddd-426e-905e-4c725b06ac9f_f34b8c7c.jpeg',
-  logoAlt: "Logo resmi Susi'ika Beauty Spa",
+  logoAlt: "Logo resmi Sus'ika Beauty Spa",
 
   ownerProfile: {
     name: "Bu Ika (Sus'ika)",
     role: 'Owner & Terapis Utama',
     photo: profileBuIkaImage,
-    photoAlt: "Foto profil Bu Ika, pemilik dan terapis Susi'ika Beauty Spa",
+    photoAlt: "Foto profil Bu Ika, pemilik dan terapis Sus'ika Beauty Spa",
     bio: 'Melayani perawatan spa tubuh, ibu hamil, pasca melahirkan, pijat laktasi, hingga perawatan bayi dengan sentuhan hangat, higienis, dan berpengalaman langsung di rumah Anda.',
   },
 
   images: {
     hero: heroSpaImage,
     heroAlt:
-      "Ruang perawatan Susi'ika Beauty Spa bernuansa marun dan emas dengan lilin aromaterapi serta batu hangat",
+      "Ruang perawatan Sus'ika Beauty Spa bernuansa marun dan emas dengan lilin aromaterapi serta batu hangat",
     posterLymphatic: posterLymphaticImage,
     posterLymphaticAlt:
       'Poster Seminar Lymphatic RF Lipolysis bersama instruktur Sus Ika, SIBS (ELPIKHI)',

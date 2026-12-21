@@ -104,7 +104,7 @@ export function CartDrawer({
     );
 
     const lines = [
-      "Halo Susi'ika Beauty Spa 🌸",
+      "Halo Sus'ika Beauty Spa 🌸",
       'Saya ingin memesan:',
       ...itemLines,
       `Total: ${formatRupiah(totalPrice)}`,

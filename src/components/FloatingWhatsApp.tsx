@@ -28,7 +28,7 @@ export function FloatingWhatsApp() {
             <div className="space-y-2">
               {SITE_CONFIG.whatsappAdmins.map((admin) => {
                 const href = `https://wa.me/${admin.number}?text=${encodeURIComponent(
-                  "Halo Susi'ika Beauty Spa 🌸\nSaya ingin bertanya mengenai layanan home care. Terima kasih."
+                  "Halo Sus'ika Beauty Spa 🌸\nSaya ingin bertanya mengenai layanan home care. Terima kasih."
                 )}`;
                 return (
                   <a
@@ -53,7 +53,7 @@ export function FloatingWhatsApp() {
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
         className="inline-flex h-13 w-13 sm:h-14 sm:w-14 items-center justify-center rounded-full border-2 border-[#F3E3B3] bg-gradient-to-br from-[#E6C976] via-[#C9A24B] to-[#9E7929] text-[#3B0A14] shadow-[0_14px_30px_-8px_rgba(0,0,0,0.65)] hover:scale-105 transition-transform duration-200 cursor-pointer"
-        aria-label={isOpen ? 'Tutup pilihan WhatsApp' : 'Chat WhatsApp Susi\'ika Beauty Spa'}
+        aria-label={isOpen ? 'Tutup pilihan WhatsApp' : 'Chat WhatsApp Sus\'ika Beauty Spa'}
         aria-expanded={isOpen}
       >
         {isOpen ? (
