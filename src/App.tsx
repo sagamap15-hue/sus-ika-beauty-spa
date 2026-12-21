@@ -8,6 +8,7 @@ import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { PromoSection } from './components/PromoSection';
 import { ServiceCatalog } from './components/ServiceCatalog';
+import { ProgramsSection } from './components/ProgramsSection';
 import { HowToOrder } from './components/HowToOrder';
 import { ContactFooter } from './components/ContactFooter';
 import { CartDrawer } from './components/CartDrawer';
@@ -166,6 +167,7 @@ export default function App() {
             onAdd={handleAddService}
             onDecrement={handleDecrementById}
           />
+          <ProgramsSection />
           <HowToOrder />
         </main>
 

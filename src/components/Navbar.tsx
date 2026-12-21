@@ -11,6 +11,7 @@ interface NavbarProps {
 const NAV_LINKS = [
   { href: '#promo', label: 'Promo' },
   { href: '#layanan', label: 'Layanan' },
+  { href: '#pelatihan', label: 'Pelatihan' },
   { href: '#cara-pesan', label: 'Cara Pesan' },
   { href: '#kontak', label: 'Kontak' },
 ];

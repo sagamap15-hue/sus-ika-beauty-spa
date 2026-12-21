@@ -1,5 +1,7 @@
 import heroSpaImage from './assets/images/hero_spa_sanctuary_1797780564415.jpg';
 import profileBuIkaImage from './assets/images/profile_bu_ika.jpeg';
+import posterLymphaticImage from './assets/images/poster_pelatihan_lymphatic.jpeg';
+import momBabyCareImage from './assets/images/promo_mom_baby_care_1797780565212.jpg';
 
 /**
  * Konfigurasi utama website Susi'ika Beauty Spa – Mom & Baby Care.
@@ -33,6 +35,12 @@ export const SITE_CONFIG = {
     hero: heroSpaImage,
     heroAlt:
       "Ruang perawatan Susi'ika Beauty Spa bernuansa marun dan emas dengan lilin aromaterapi serta batu hangat",
+    posterLymphatic: posterLymphaticImage,
+    posterLymphaticAlt:
+      'Poster Seminar Lymphatic RF Lipolysis bersama instruktur Sus Ika, SIBS (ELPIKHI)',
+    trainingPostPartum: momBabyCareImage,
+    trainingPostPartumAlt:
+      'Perlengkapan perawatan ibu pasca melahirkan dan bayi untuk pelatihan privat Sus Pasca',
   },
 
   // Daftar nomor WhatsApp tujuan pemesanan
