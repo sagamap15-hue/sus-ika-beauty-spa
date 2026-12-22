@@ -2,6 +2,7 @@ import heroSpaImage from './assets/images/hero_spa_sanctuary_1797780564415.jpg';
 import profileBuIkaImage from './assets/images/profile_bu_ika.jpeg';
 import posterLymphaticImage from './assets/images/poster_pelatihan_lymphatic.jpeg';
 import momBabyCareImage from './assets/images/promo_mom_baby_care_1797780565212.jpg';
+import logoSusIkaImage from './assets/images/logo_sus_ika.jpeg';
 
 /**
  * Konfigurasi utama website Sus'ika Beauty Spa – Mom & Baby Care.
@@ -20,7 +21,7 @@ export const SITE_CONFIG = {
     "Silakan hubungi Sus'ika Beauty Spa untuk informasi dan pemesanan.",
 
   // Logo resmi, foto profil pemilik, & gambar hero
-  logo: '/assets/aistudio/c17206fd-6ddd-426e-905e-4c725b06ac9f_f34b8c7c.jpeg',
+  logo: logoSusIkaImage,
   logoAlt: "Logo resmi Sus'ika Beauty Spa",
 
   ownerProfile: {
